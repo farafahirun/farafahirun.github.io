@@ -1,0 +1,1 @@
+var e=`/cellmove/assets/ort-wasm-simd-threaded-qh98TCA_.wasm`;export{e as default};
